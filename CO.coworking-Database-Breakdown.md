@@ -43,6 +43,16 @@ INSERT INTO `rooms`(
         ?, ?, ?, ?
     );
 ```
+#### Pricing is added implicitly in the application logic with its room 
+``` sql 
+INSERT INTO `pricing`(
+        `amount`,
+        `type`,
+        `room_id`
+    ) VALUES (
+        ?, ?, ?
+    )
+```
 
 ### Read 
 ``` sql 
@@ -89,4 +99,9 @@ SELECT * FROM reservations
         AND type = ?
         AND seat_number = ?
         AND room_id = ?
+```
+... if `seat_number` is `NULL`
+```sql
+-- AND seat_number = ?
+AND seat_number IS null
 ```
