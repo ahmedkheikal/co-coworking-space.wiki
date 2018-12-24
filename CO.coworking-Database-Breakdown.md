@@ -1,4 +1,5 @@
-## Customer Crud
+[Database Structure](https://github.com/ahmedkheikal/co-coworking-space/wiki/Database-Structure)
+## Customer CRUD
 ### Create
 ``` sql
 INSERT INTO `customers`(
@@ -31,7 +32,7 @@ UPDATE `customers` SET
 DELETE FROM customers WHERE id = ?;
 ```
 
-Room CRUD
+## Room CRUD
 ### Create 
 ```sql
 INSERT INTO `rooms`(
