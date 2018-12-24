@@ -1,0 +1,1 @@
+You can find SQL Code for creating database in [db-create.sql](https://github.com/ahmedkheikal/co-coworking-space/blob/master/db-create.sql) 
