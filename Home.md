@@ -1,0 +1,1 @@
+This Wiki will contain application and database breakdown for educational purposes
